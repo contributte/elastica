@@ -92,11 +92,11 @@ class Panel implements IBarPanel
 			$data = $object->getData();
 
 			try {
-				return !is_array($data) ? Json::decode($data, Json::FORCE_ARRAY) : $data;
+				return !is_array($data) ? Json::decode($data, forceArrays: true) : $data;
 			} catch (JsonException $e) {
 				try {
 					/** @phpstan-var mixed $data */
-					return array_map(fn ($row) => Json::decode((string) $row, Json::FORCE_ARRAY), is_string($data) ? explode("\n", trim($data)) : []);
+					return array_map(fn ($row) => Json::decode((string) $row, forceArrays: true), is_string($data) ? explode("\n", trim($data)) : []);
 				} catch (JsonException $e) {
 					return $data;
 				}

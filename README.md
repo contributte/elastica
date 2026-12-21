@@ -34,7 +34,7 @@ For details on how to use this package, check out our [documentation](.docs).
 
 | State       | Version | Branch   | Nette | PHP     |
 |-------------|---------|----------|-------|---------|
-| dev         | `^2.1`  | `master` | 3.1+  | `>=8.1` |
+| dev         | `^2.1`  | `master` | 3.1+  | `>=8.3` |
 | stable      | `^2.0`  | `master` | 3.1+  | `>=8.1` |
 
 ## Development
